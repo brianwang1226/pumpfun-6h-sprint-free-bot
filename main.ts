@@ -6,6 +6,6 @@
 // 20% trailing stop armed at +40%, 300-slot max hold.
 
 import { runBot } from './vendor/makefun-bot.ts';
-import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
+import { buildBot, DEFAULTS } from './strategy.ts';
 
-await runBot(createStrategy(DEFAULT_PARAMS));
+await runBot(buildBot(DEFAULTS));
